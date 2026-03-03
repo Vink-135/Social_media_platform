@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+graphene>=3.0.0
+graphql-core>=3.0.0
+sqlalchemy
+starlette
